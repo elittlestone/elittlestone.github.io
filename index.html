@@ -1,16 +1,280 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>My Projects</title>
-  <link rel="stylesheet" href="custom_theme.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ethan Littlestone | Bioinformatician</title>
+<meta name="description" content="Ethan Littlestone, bioinformatician at the University of South Florida. Single-cell and bulk transcriptomics, T cell states and immunotherapy response in cancer.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b1117" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="Ethan Littlestone | Bioinformatician">
+<meta property="og:description" content="Single-cell and bulk transcriptomics, T cell states and immunotherapy response in cancer.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elittlestone.github.io/">
+<link rel="canonical" href="https://elittlestone.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>
+  // Apply a saved theme before first paint to avoid a flash.
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    document.documentElement.classList.add('js');
+  })();
+</script>
+<link rel="preload" href="assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body>
-  <h1>Welcome to my GitHub Pages</h1>
-  <p>Click the project folder to explore:</p>
-  <ul>
-    <li><a href="sc_rna_seq_analysis/index.html">SC_RNA_SEQ Project</a></li>
-  </ul>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="nav__inner">
+    <a class="nav__brand" href="#top" aria-label="Ethan Littlestone, back to top">EL</a>
+    <nav aria-label="Sections">
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+      <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas class="hero__field" aria-hidden="true"></canvas>
+    <div class="hero__inner">
+      <p class="eyebrow">Bioinformatician &middot; University of South Florida</p>
+      <h1 id="hero-title">Ethan<br>Littlestone</h1>
+      <p class="hero__lede">I study T cell states linked to immunotherapy response in cancer, using single-cell and bulk transcriptomics.</p>
+      <ul class="hero__actions">
+        <li><a class="btn btn--primary" href="#research">See my research</a></li>
+        <li><a class="btn" href="#contact">Get in touch</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="section__head reveal">
+      <p class="section__num" aria-hidden="true">01</p>
+      <h2 id="about-title">About</h2>
+    </div>
+    <div class="about reveal">
+      <div class="about__text">
+        <p>I'm a bioinformatician with a wet-lab background in microbiology and NGS library preparation. I work with single-cell and bulk transcriptomics, comparative genomics and protein structure analysis, statistical modeling, and reproducible workflows on high-performance computing clusters.</p>
+        <p>At the University of South Florida College of Nursing, I analyze public single-cell and bulk omics data from cancer patients to study response to immune checkpoint blockade. Before that, I was at the National Institutes of Health, studying the evolution of fungal proteins with structure prediction and comparative genomics.</p>
+      </div>
+      <dl class="about__facts" aria-label="Education">
+        <div>
+          <dt>M.S. Bioinformatics</dt>
+          <dd>Northeastern University, Boston, MA &middot; 2025</dd>
+        </div>
+        <div>
+          <dt>M.S. Medical Microbiology and Biochemistry</dt>
+          <dd>University of Florida, Gainesville, FL &middot; 2022</dd>
+        </div>
+        <div>
+          <dt>B.S. Microbiology and Cell Science</dt>
+          <dd>University of Florida, Gainesville, FL &middot; 2021</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="research" aria-labelledby="research-title">
+    <div class="section__head reveal">
+      <p class="section__num" aria-hidden="true">02</p>
+      <h2 id="research-title">Research &amp; projects</h2>
+    </div>
+    <ul class="cards">
+      <li class="card reveal">
+        <p class="card__meta">USF &middot; 2025&ndash;present</p>
+        <h3>Reference atlases and Tpex annotation</h3>
+        <p>How reference atlases and automated annotation algorithms identify progenitor-exhausted CD8<sup>+</sup> T cells (Tpex) in over 600,000 CD8 T cells from five cancer cohorts.</p>
+        <ul class="tags" aria-label="Methods"><li>scRNA-seq</li><li>Cell annotation</li><li>Snakemake</li></ul>
+      </li>
+      <li class="card reveal">
+        <p class="card__meta">USF &middot; Software</p>
+        <h3>tpex</h3>
+        <p>A command-line and graphical tool that runs Tpex annotation on HPC clusters, built alongside reproducible Snakemake workflows.</p>
+        <ul class="tags" aria-label="Methods"><li>CLI &amp; GUI</li><li>HPC</li><li>Workflows</li></ul>
+      </li>
+      <li class="card reveal">
+        <p class="card__meta">USF &middot; AACR 2026</p>
+        <h3>Precursor-exhausted T cells and checkpoint blockade</h3>
+        <p>Transcriptional programs of precursor-exhausted CD8<sup>+</sup> T cells associated with checkpoint blockade response in non-small cell lung cancer.</p>
+        <ul class="tags" aria-label="Methods"><li>CD8 T cells</li><li>NSCLC</li><li>Immunotherapy</li></ul>
+      </li>
+      <li class="card reveal">
+        <p class="card__meta">NIH &middot; 2025</p>
+        <h3>Kinetochore protein evolution in fungi</h3>
+        <p>Predicted kinetochore protein structures with AlphaFold and aligned the structures of 42 cell-cycle and kinetochore proteins with FoldSeek to compare them across fungal species, for a manuscript in preparation on histone and kinetochore protein phylogeny.</p>
+        <ul class="tags" aria-label="Methods"><li>AlphaFold</li><li>FoldSeek</li><li>Phylogenetics</li></ul>
+      </li>
+      <li class="card reveal">
+        <p class="card__meta">NIH &middot; 2024</p>
+        <h3>Orphan proteins in <i>Pneumocystis</i></h3>
+        <p>Genetic diversity and phylogenetic classification of the orphan protein RGs in <i>Pneumocystis macacae</i>, run on the NIH HPC cluster with Snakemake. Third-place poster at NIH Summer Intern Poster Day.</p>
+        <ul class="tags" aria-label="Methods"><li>Comparative genomics</li><li>HPC</li><li>Snakemake</li></ul>
+      </li>
+      <li class="card card--link reveal">
+        <p class="card__meta">Project page</p>
+        <h3><a href="sc_rna_seq_analysis/index.html">Single-cell RNA-seq walkthrough&nbsp;<span class="card__arrow" aria-hidden="true">&rarr;</span></a></h3>
+        <p>A worked Scanpy analysis of public GEO data, from quality control and doublet detection to clustering, cell type annotation, and marker genes, managed with Snakemake and pixi.</p>
+        <ul class="tags" aria-label="Methods"><li>Scanpy</li><li>Quarto</li><li>pixi</li></ul>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section" id="publications" aria-labelledby="publications-title">
+    <div class="section__head reveal">
+      <p class="section__num" aria-hidden="true">03</p>
+      <h2 id="publications-title">Publications &amp; presentations</h2>
+    </div>
+    <ol class="pubs">
+      <li class="pub reveal">
+        <p class="pub__kind">Journal article &middot; 2026</p>
+        <p class="pub__title">A cross-region meta-analysis and machine learning identifies a 37-gene signature associated with Alzheimer&rsquo;s disease</p>
+        <p class="pub__authors">Shah KC, <strong>Littlestone E</strong>, Ahmmad MR, Wang C, Xu Y, Zhang X</p>
+        <p class="pub__venue"><i>Biomedicines</i>. 2026;14(9):2032. <a href="https://doi.org/10.3390/biomedicines14092032">doi:10.3390/biomedicines14092032</a></p>
+      </li>
+      <li class="pub reveal">
+        <p class="pub__kind">Conference abstract &middot; 2026</p>
+        <p class="pub__title">Transcriptional programs of precursor-exhausted CD8<sup>+</sup> T cells associated with checkpoint blockade response in NSCLC</p>
+        <p class="pub__authors"><strong>Littlestone E</strong>, Ahmmad MR, Zhang X</p>
+        <p class="pub__venue">AACR Annual Meeting 2026, Abstract 7430. <i>Cancer Res</i>. 2026;86(7 Suppl). Also presented at USF Health Research Day 2026.</p>
+      </li>
+      <li class="pub reveal">
+        <p class="pub__kind">Conference abstract</p>
+        <p class="pub__title">Comparative analysis of bioinformatics tools for CD8<sup>+</sup> T cell annotation in lung cancer single-cell RNA-seq data</p>
+        <p class="pub__venue">Immune Circuitry and Molecular Pathways in Tissue Homeostasis, Infection, and Disease Conference.</p>
+      </li>
+      <li class="pub reveal">
+        <p class="pub__kind">Poster &middot; 2024 &middot; Third-place award</p>
+        <p class="pub__title">Genetic diversity and phylogenetic classification of the orphan protein RGs in the fungal pathogen <i>Pneumocystis macacae</i></p>
+        <p class="pub__venue">NIH Summer Intern Program Poster Day 2024.</p>
+      </li>
+      <li class="pub pub--prep reveal">
+        <p class="pub__kind">Abstract &middot; In preparation</p>
+        <p class="pub__title">Not one population: atlas and algorithm choice influences which progenitor-exhausted CD8 T cells are identified in scRNA-seq data</p>
+        <p class="pub__venue">AACR Annual Meeting 2027.</p>
+      </li>
+      <li class="pub pub--prep reveal">
+        <p class="pub__kind">Abstract &middot; In preparation</p>
+        <p class="pub__title">Benchmarking label-transfer algorithms, large language models, and foundation models for progenitor-exhausted CD8<sup>+</sup> T cell identification in cancer scRNA-seq</p>
+        <p class="pub__venue">AACR Data Science and Artificial Intelligence in Oncology.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="experience-title">
+    <div class="section__head reveal">
+      <p class="section__num" aria-hidden="true">04</p>
+      <h2 id="experience-title">Experience</h2>
+    </div>
+    <ol class="timeline">
+      <li class="job reveal">
+        <p class="job__when"><time datetime="2025-07">Jul 2025</time> &ndash; present</p>
+        <h3 class="job__role">Bioinformatician I</h3>
+        <p class="job__org">University of South Florida, College of Nursing</p>
+        <ul class="job__notes">
+          <li>Analyze public single-cell and bulk omics data from cancer patients to study response to immune checkpoint blockade.</li>
+          <li>Compare how reference atlases and automated annotation algorithms identify Tpex cells in over 600,000 CD8 T cells from five cancer cohorts.</li>
+          <li>Build reproducible Snakemake workflows and tpex, a command-line and graphical tool for Tpex annotation on HPC clusters.</li>
+          <li>Present research findings weekly with collaborators.</li>
+        </ul>
+      </li>
+      <li class="job reveal">
+        <p class="job__when"><time datetime="2025-01">Jan 2025</time> &ndash; <time datetime="2025-04">Apr 2025</time></p>
+        <h3 class="job__role">Academic Fellow</h3>
+        <p class="job__org">National Institutes of Health, Critical Care Medicine Department</p>
+        <ul class="job__notes">
+          <li>Contributed to a manuscript in preparation on the phylogeny of histone and kinetochore proteins across publicly available fungal species.</li>
+          <li>Predicted kinetochore protein structures with AlphaFold and aligned 42 cell-cycle and kinetochore protein structures with FoldSeek.</li>
+          <li>Presented findings weekly to interdisciplinary colleagues, explaining computational methods to non-computational scientists.</li>
+        </ul>
+      </li>
+      <li class="job reveal">
+        <p class="job__when"><time datetime="2024-06">Jun 2024</time> &ndash; <time datetime="2024-08">Aug 2024</time></p>
+        <h3 class="job__role">Summer Intern</h3>
+        <p class="job__org">National Institutes of Health, Critical Care Medicine Department</p>
+        <ul class="job__notes">
+          <li>Studied the functions and evolutionary relationships of novel proteins in <i>Pneumocystis</i> fungal pathogens on the NIH HPC cluster.</li>
+          <li>Automated reproducible analysis pipelines with Snakemake.</li>
+          <li>Awarded third place for best research poster at NIH Summer Intern Poster Day.</li>
+        </ul>
+      </li>
+      <li class="job reveal">
+        <p class="job__when"><time datetime="2022-06">Jun 2022</time> &ndash; <time datetime="2023-08">Aug 2023</time></p>
+        <h3 class="job__role">Laboratory Technician</h3>
+        <p class="job__org">Rapid Genomics</p>
+        <ul class="job__notes">
+          <li>Processed thousands of samples weekly with high-throughput robotics for agricultural genotyping.</li>
+          <li>Built NGS libraries for Illumina NovaSeq with the Flex-Seq Extension Ligation workflow.</li>
+          <li>Tracked sample data in laboratory information management software for downstream analysis.</li>
+        </ul>
+      </li>
+      <li class="job reveal">
+        <p class="job__when"><time datetime="2021-03">Mar 2021</time> &ndash; <time datetime="2022-06">Jun 2022</time></p>
+        <h3 class="job__role">Laboratory Technician</h3>
+        <p class="job__org">University of Florida, Department of Biochemistry</p>
+        <ul class="job__notes">
+          <li>Prepared and maintained mammalian cell culture media for experiments on a novel polio vaccine.</li>
+          <li>Assessed cell viability and growth with a hemocytometer, and quantified nucleic acid and protein yields by spectrophotometry.</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="skills" aria-labelledby="skills-title">
+    <div class="section__head reveal">
+      <p class="section__num" aria-hidden="true">05</p>
+      <h2 id="skills-title">Skills</h2>
+    </div>
+    <div class="skills">
+      <div class="skillset reveal">
+        <h3>Programming &amp; infrastructure</h3>
+        <ul class="chips"><li>Python</li><li>R</li><li>Bash</li><li>Git</li><li>Snakemake</li><li>Nextflow</li><li>SLURM / HPC</li><li>Apptainer</li><li>tidyverse</li><li>Bioconductor</li><li>AI coding assistants (Claude Code)</li></ul>
+      </div>
+      <div class="skillset reveal">
+        <h3>Bioinformatics tools</h3>
+        <ul class="chips"><li>Scanpy</li><li>Seurat</li><li>scVI-tools</li><li>DESeq2</li><li>BLAST</li><li>ClustalO</li><li>IGV</li><li>Jalview</li><li>Bowtie2</li><li>Trimmomatic</li><li>BWA-MEM</li><li>AlphaFold</li><li>FoldSeek</li><li>Conda / Mamba / Pixi</li></ul>
+      </div>
+      <div class="skillset reveal">
+        <h3>Data analysis</h3>
+        <ul class="chips"><li>Data collection &amp; cleaning</li><li>Visualization</li><li>Statistical modeling</li><li>Workflow automation</li><li>Reproducible code</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="section__head reveal">
+      <p class="section__num" aria-hidden="true">06</p>
+      <h2 id="contact-title">Contact</h2>
+    </div>
+    <div class="contact__body reveal">
+      <p class="contact__lede">Email is the best way to reach me. My code is on GitHub.</p>
+      <ul class="contact__links">
+        <li><a class="contact__link" href="mailto:ethanlittlestone@gmail.com"><span class="contact__label">Email</span><span class="contact__value">ethanlittlestone@gmail.com</span></a></li>
+        <li><a class="contact__link" href="https://github.com/elittlestone"><span class="contact__label">GitHub</span><span class="contact__value">github.com/elittlestone</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>&copy; 2026 Ethan Littlestone</p>
+  <p><a href="#top">Back to top</a></p>
+</footer>
 </body>
 </html>
-
