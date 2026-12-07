@@ -11,6 +11,10 @@
 <link rel="canonical" href="https://elittlestone.github.io/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  // Apply a saved theme before first paint.
+  try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -19,7 +23,7 @@
 <header class="masthead">
   <h1>Ethan Littlestone</h1>
   <p class="tagline">Bioinformatician working across single-cell, bulk and comparative genomics, with a focus on immune cell states in cancer.</p>
-  <p class="links"><a href="mailto:ethanlittlestone@gmail.com">Email</a><span aria-hidden="true"> · </span><a href="https://github.com/elittlestone">GitHub</a><span aria-hidden="true"> · </span><a href="resume.pdf">Resume (PDF)</a></p>
+  <p class="links"><a href="mailto:ethanlittlestone@gmail.com">Email</a><span aria-hidden="true"> · </span><a href="https://github.com/elittlestone">GitHub</a><span aria-hidden="true"> · </span><a href="resume.pdf">Resume (PDF)</a><button class="theme-toggle" type="button" hidden>Light</button></p>
   <nav aria-label="Sections">
     <ul>
       <li><a href="#about">About</a></li>
@@ -150,5 +154,25 @@
   <p>© 2026 Ethan Littlestone</p>
 </footer>
 </div>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.querySelector('.theme-toggle');
+    var sys = window.matchMedia('(prefers-color-scheme: dark)');
+    function current() { return root.getAttribute('data-theme') || (sys.matches ? 'dark' : 'light'); }
+    function label() {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      btn.textContent = next === 'light' ? 'Light' : 'Dark';
+      btn.setAttribute('aria-label', 'Switch to ' + next + ' theme');
+    }
+    btn.hidden = false; label();
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      label();
+    });
+    if (sys.addEventListener) sys.addEventListener('change', label);
+  })();
+</script>
 </body>
 </html>
