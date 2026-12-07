@@ -21,8 +21,7 @@
   --accent-hover: #074845;
   --date: #3f6e6a;
   --focus: #0b6763;
-  --band-points: url("img/band-points-light.png");
-  --band-contours: url("img/band-contours-light.png");
+  --band-image: url("img/band-contours-light.png");
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -37,8 +36,7 @@
     --accent-hover: #a5ddd7;
     --date: #93bdb7;
     --focus: #72c6bd;
-  --band-points: url("img/band-points-dark.png");
-  --band-contours: url("img/band-contours-dark.png");
+  --band-image: url("img/band-contours-dark.png");
     color-scheme: dark;
   }
 }
@@ -53,8 +51,7 @@
   --accent-hover: #a5ddd7;
   --date: #93bdb7;
   --focus: #72c6bd;
-  --band-points: url("img/band-points-dark.png");
-  --band-contours: url("img/band-contours-dark.png");
+  --band-image: url("img/band-contours-dark.png");
   color-scheme: dark;
 }
 
@@ -82,10 +79,9 @@ sup { line-height: 0; }
 /* Header band */
 .masthead {
   /* Faint UMAP of the public 10x PBMC 3k dataset; capped at 16% opacity so text contrast stays AA. */
-  background: var(--band) var(--band-points) no-repeat right center / cover;
+  background: var(--band) var(--band-image) no-repeat right center / cover;
   border-bottom: 1px solid var(--band-rule);
 }
-.masthead[data-band="contours"] { background-image: var(--band-contours); }
 .masthead__inner {
   max-width: 46rem; margin: 0 auto; padding: 3.75rem 1.5rem 2rem;
   display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 2rem; align-items: center;
