@@ -33,8 +33,11 @@
 <header class="nav" id="top">
   <div class="nav__inner">
     <a class="nav__brand" href="#top" aria-label="Ethan Littlestone, back to top">EL</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-links" hidden>
+      <span class="nav__menu-icon" aria-hidden="true"></span><span class="nav__menu-label">Menu</span>
+    </button>
     <nav aria-label="Sections">
-      <ul class="nav__links">
+      <ul class="nav__links" id="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#publications">Publications</a></li>
@@ -59,7 +62,8 @@
       <p class="hero__lede">I study T cell states linked to immunotherapy response in cancer, using single-cell and bulk transcriptomics.</p>
       <ul class="hero__actions">
         <li><a class="btn btn--primary" href="#research">See my research</a></li>
-        <li><a class="btn" href="#contact">Get in touch</a></li>
+        <li><a class="btn" href="resume.pdf">Resume (PDF)</a></li>
+        <li><a class="btn btn--quiet" href="#contact">Get in touch</a></li>
       </ul>
     </div>
   </section>
@@ -267,6 +271,7 @@
       <ul class="contact__links">
         <li><a class="contact__link" href="mailto:ethanlittlestone@gmail.com"><span class="contact__label">Email</span><span class="contact__value">ethanlittlestone@gmail.com</span></a></li>
         <li><a class="contact__link" href="https://github.com/elittlestone"><span class="contact__label">GitHub</span><span class="contact__value">github.com/elittlestone</span></a></li>
+        <li><a class="contact__link" href="resume.pdf"><span class="contact__label">Resume</span><span class="contact__value">Resume (PDF)</span></a></li>
       </ul>
     </div>
   </section>

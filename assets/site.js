@@ -32,6 +32,29 @@
 
   // Nav border on scroll and current-section highlight
   var nav = document.querySelector('.nav');
+
+  // Mobile menu: a disclosure button that shows and hides the section links.
+  var menuBtn = document.querySelector('.nav__menu');
+  var narrow = window.matchMedia('(max-width: 820px)');
+  function setMenu(open, focusBtn) {
+    if (!menuBtn) return;
+    nav.classList.toggle('is-open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.querySelector('.nav__menu-label').textContent = open ? 'Close' : 'Menu';
+    if (!open && focusBtn) menuBtn.focus();
+  }
+  if (menuBtn && nav) {
+    menuBtn.hidden = false;
+    menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+    nav.querySelectorAll('.nav__links a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) setMenu(false, true);
+    });
+    document.addEventListener('click', function (e) {
+      if (nav.classList.contains('is-open') && !nav.contains(e.target)) setMenu(false);
+    });
+    narrow.addEventListener && narrow.addEventListener('change', function () { if (!narrow.matches) setMenu(false); });
+  }
   function onScroll() { nav && nav.classList.toggle('is-scrolled', window.scrollY > 8); }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
