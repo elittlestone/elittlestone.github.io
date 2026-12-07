@@ -6,8 +6,8 @@
 <title>Ethan Littlestone</title>
 <meta name="description" content="Ethan Littlestone, bioinformatician working across single-cell, bulk and comparative genomics, with a focus on immune cell states in cancer.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#17191d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#eef5f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c2727" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://elittlestone.github.io/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,22 +19,27 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="page">
 <header class="masthead">
-  <h1>Ethan Littlestone</h1>
-  <p class="tagline">Bioinformatician working across single-cell, bulk and comparative genomics, with a focus on immune cell states in cancer.</p>
-  <p class="links"><a href="mailto:ethanlittlestone@gmail.com">Email</a><span aria-hidden="true"> · </span><a href="https://github.com/elittlestone">GitHub</a><span aria-hidden="true"> · </span><a href="resume.pdf">Resume (PDF)</a><button class="theme-toggle" type="button" hidden>Light</button></p>
-  <nav aria-label="Sections">
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#skills">Skills</a></li>
-    </ul>
-  </nav>
+  <div class="masthead__inner">
+    <div class="masthead__text">
+      <h1>Ethan Littlestone</h1>
+      <p class="tagline">Bioinformatician working across single-cell, bulk and comparative genomics, with a focus on immune cell states in cancer.</p>
+      <p class="links"><a href="mailto:ethanlittlestone@gmail.com">Email</a><span aria-hidden="true"> · </span><a href="https://github.com/elittlestone">GitHub</a><span aria-hidden="true"> · </span><a href="resume.pdf">Resume (PDF)</a><button class="theme-toggle" type="button" hidden>Light</button></p>
+    </div>
+    <!-- A headshot can go here later as <img class="masthead__photo" ...>; the grid leaves a column for it. -->
+  </div>
 </header>
+<div class="page">
+<nav aria-label="Sections">
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+  </ul>
+</nav>
 
 <main id="main">
 <section id="about" aria-labelledby="about-h">
@@ -58,8 +63,17 @@
   <h3>Orphan proteins in <i>Pneumocystis</i></h3>
   <p>As an NIH summer intern, I studied the functions and evolutionary relationships of novel proteins in <i>Pneumocystis</i> fungal pathogens on the NIH high-performance computing cluster, with pipelines written in Snakemake. The poster on the orphan protein RGs in <i>Pneumocystis macacae</i> took third place at NIH Summer Intern Poster Day.</p>
 
-  <h3>A single-cell RNA-seq walkthrough</h3>
-  <p>This is a worked Scanpy analysis of public GEO data, from quality control and doublet detection to clustering, cell type annotation and marker genes, run with Snakemake and pixi. <a href="sc_rna_seq_analysis/index.html">Read the analysis</a>.</p>
+  <div class="project-fig">
+    <div>
+      <h3>A single-cell RNA-seq walkthrough</h3>
+      <p>This is a worked Scanpy analysis of public GEO data, from quality control and doublet detection to clustering, cell type annotation and marker genes, run with Snakemake and pixi. <a href="sc_rna_seq_analysis/index.html">Read the analysis</a>.</p>
+    </div>
+    <figure>
+      <img class="fig-light" src="assets/img/walkthrough-umap-light.png" width="680" height="403" loading="lazy" alt="UMAP of single cells from the walkthrough, colored by cell type: T cells, B cells, plasma cells, macrophages, DCs, mast cells, epithelial cells, fibroblasts and endothelial cells form separate clusters.">
+      <img class="fig-dark" src="assets/img/walkthrough-umap-dark.png" width="680" height="403" loading="lazy" alt="UMAP of single cells from the walkthrough, colored by cell type: T cells, B cells, plasma cells, macrophages, DCs, mast cells, epithelial cells, fibroblasts and endothelial cells form separate clusters.">
+      <figcaption>Cells from the walkthrough’s two samples, colored by CellTypist coarse labels, with the larger groups named. Redrawn from the analysis output.</figcaption>
+    </figure>
+  </div>
 </section>
 
 <section id="publications" aria-labelledby="publications-h">
@@ -67,64 +81,79 @@
 
   <h3>Journal articles</h3>
   <ol class="refs">
-    <li>Shah KC, <b>Littlestone E</b>, Ahmmad MR, Wang C, Xu Y, Zhang X. A cross-region meta-analysis and machine learning identifies a 37-gene signature associated with Alzheimer’s disease. <i>Biomedicines</i>. 2026;14(9):2032. <a href="https://doi.org/10.3390/biomedicines14092032">doi:10.3390/biomedicines14092032</a></li>
+    <li><span class="year">2026</span><span class="cite">Shah KC, <b>Littlestone E</b>, Ahmmad MR, Wang C, Xu Y, Zhang X. A cross-region meta-analysis and machine learning identifies a 37-gene signature associated with Alzheimer’s disease. <i>Biomedicines</i>. 2026;14(9):2032. <a href="https://doi.org/10.3390/biomedicines14092032">doi:10.3390/biomedicines14092032</a></span></li>
   </ol>
 
   <h3>Conference abstracts and posters</h3>
   <ol class="refs">
-    <li><b>Littlestone E</b>, Ahmmad MR, Zhang X. Transcriptional programs of precursor-exhausted CD8<sup>+</sup> T cells associated with checkpoint blockade response in NSCLC. AACR Annual Meeting 2026, Abstract 7430. <i>Cancer Res</i>. 2026;86(7 Suppl). Also presented at USF Health Research Day 2026.</li>
-    <li>Comparative analysis of bioinformatics tools for CD8<sup>+</sup> T cell annotation in lung cancer single-cell RNA-seq data. Immune Circuitry and Molecular Pathways in Tissue Homeostasis, Infection, and Disease Conference.</li>
-    <li>Genetic diversity and phylogenetic classification of the orphan protein RGs in the fungal pathogen <i>Pneumocystis macacae</i>. NIH Summer Intern Program Poster Day 2024. Third-place poster award.</li>
+    <li><span class="year">2026</span><span class="cite"><b>Littlestone E</b>, Ahmmad MR, Zhang X. Transcriptional programs of precursor-exhausted CD8<sup>+</sup> T cells associated with checkpoint blockade response in NSCLC. AACR Annual Meeting 2026, Abstract 7430. <i>Cancer Res</i>. 2026;86(7 Suppl). Also presented at USF Health Research Day 2026.</span></li>
+    <li><span class="year"></span><span class="cite">Comparative analysis of bioinformatics tools for CD8<sup>+</sup> T cell annotation in lung cancer single-cell RNA-seq data. Immune Circuitry and Molecular Pathways in Tissue Homeostasis, Infection, and Disease Conference.</span></li>
+    <li><span class="year">2024</span><span class="cite">Genetic diversity and phylogenetic classification of the orphan protein RGs in the fungal pathogen <i>Pneumocystis macacae</i>. NIH Summer Intern Program Poster Day 2024. Third-place poster award.</span></li>
   </ol>
 
   <h3>In preparation</h3>
   <ol class="refs">
-    <li>Not one population: atlas and algorithm choice influences which progenitor-exhausted CD8 T cells are identified in scRNA-seq data. Abstract for the AACR Annual Meeting 2027.</li>
-    <li>Benchmarking label-transfer algorithms, large language models, and foundation models for progenitor-exhausted CD8<sup>+</sup> T cell identification in cancer scRNA-seq. Abstract for AACR Data Science and Artificial Intelligence in Oncology.</li>
+    <li><span class="year"></span><span class="cite">Not one population: atlas and algorithm choice influences which progenitor-exhausted CD8 T cells are identified in scRNA-seq data. Abstract for the AACR Annual Meeting 2027.</span></li>
+    <li><span class="year"></span><span class="cite">Benchmarking label-transfer algorithms, large language models, and foundation models for progenitor-exhausted CD8<sup>+</sup> T cell identification in cancer scRNA-seq. Abstract for AACR Data Science and Artificial Intelligence in Oncology.</span></li>
   </ol>
 </section>
 
 <section id="experience" aria-labelledby="experience-h">
   <h2 id="experience-h">Experience</h2>
   <div class="entry">
-    <h3>Bioinformatician I, University of South Florida, College of Nursing</h3>
-    <p class="when">July 2025 to present</p>
+    <p class="when">Jul 2025 – present</p>
+    <div class="what">
+    <h3>Bioinformatician I</h3>
+    <p class="org">University of South Florida, College of Nursing</p>
     <ul>
       <li>Analyze public single-cell and bulk omics data from cancer patients to study response to immune checkpoint blockade.</li>
       <li>Build reproducible Snakemake workflows and <span translate="no">tpex</span>, a tool for Tpex annotation on HPC clusters.</li>
       <li>Present research findings weekly with collaborators.</li>
     </ul>
+    </div>
   </div>
   <div class="entry">
-    <h3>Academic Fellow, National Institutes of Health, Critical Care Medicine Department</h3>
-    <p class="when">January 2025 to April 2025</p>
+    <p class="when">Jan – Apr 2025</p>
+    <div class="what">
+    <h3>Academic Fellow</h3>
+    <p class="org">National Institutes of Health, Critical Care Medicine Department</p>
     <ul>
       <li>Predicted and compared kinetochore protein structures across fungal species with AlphaFold and FoldSeek.</li>
       <li>Presented findings weekly to interdisciplinary colleagues, explaining computational methods to non-computational scientists.</li>
     </ul>
+    </div>
   </div>
   <div class="entry">
-    <h3>Summer Intern, National Institutes of Health, Critical Care Medicine Department</h3>
-    <p class="when">June 2024 to August 2024</p>
+    <p class="when">Jun – Aug 2024</p>
+    <div class="what">
+    <h3>Summer Intern</h3>
+    <p class="org">National Institutes of Health, Critical Care Medicine Department</p>
     <ul>
       <li>Studied novel proteins in <i>Pneumocystis</i> fungal pathogens on the NIH HPC cluster, with reproducible Snakemake pipelines.</li>
       <li>Third place for best research poster at NIH Summer Intern Poster Day.</li>
     </ul>
+    </div>
   </div>
   <div class="entry">
-    <h3>Laboratory Technician, Rapid Genomics</h3>
-    <p class="when">June 2022 to August 2023</p>
+    <p class="when">Jun 2022 – Aug 2023</p>
+    <div class="what">
+    <h3>Laboratory Technician</h3>
+    <p class="org">Rapid Genomics</p>
     <ul>
       <li>Processed thousands of samples weekly with high-throughput robotics for agricultural genotyping.</li>
       <li>Built NGS libraries for the Illumina NovaSeq with the Flex-Seq Extension Ligation workflow, and tracked samples in laboratory information management software.</li>
     </ul>
+    </div>
   </div>
   <div class="entry">
-    <h3>Laboratory Technician, University of Florida, Department of Biochemistry</h3>
-    <p class="when">March 2021 to June 2022</p>
+    <p class="when">Mar 2021 – Jun 2022</p>
+    <div class="what">
+    <h3>Laboratory Technician</h3>
+    <p class="org">University of Florida, Department of Biochemistry</p>
     <ul>
       <li>Prepared mammalian cell culture media for experiments on a novel polio vaccine; measured cell viability and nucleic acid and protein yields.</li>
     </ul>
+    </div>
   </div>
 </section>
 
