@@ -21,6 +21,8 @@
   --accent-hover: #074845;
   --date: #3f6e6a;
   --focus: #0b6763;
+  --band-points: url("img/band-points-light.png");
+  --band-contours: url("img/band-contours-light.png");
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -35,6 +37,8 @@
     --accent-hover: #a5ddd7;
     --date: #93bdb7;
     --focus: #72c6bd;
+  --band-points: url("img/band-points-dark.png");
+  --band-contours: url("img/band-contours-dark.png");
     color-scheme: dark;
   }
 }
@@ -49,6 +53,8 @@
   --accent-hover: #a5ddd7;
   --date: #93bdb7;
   --focus: #72c6bd;
+  --band-points: url("img/band-points-dark.png");
+  --band-contours: url("img/band-contours-dark.png");
   color-scheme: dark;
 }
 
@@ -74,7 +80,12 @@ sup { line-height: 0; }
 .skip:focus { top: 1rem; }
 
 /* Header band */
-.masthead { background: var(--band); border-bottom: 1px solid var(--band-rule); }
+.masthead {
+  /* Faint UMAP of the public 10x PBMC 3k dataset; capped at 16% opacity so text contrast stays AA. */
+  background: var(--band) var(--band-points) no-repeat right center / cover;
+  border-bottom: 1px solid var(--band-rule);
+}
+.masthead[data-band="contours"] { background-image: var(--band-contours); }
 .masthead__inner {
   max-width: 46rem; margin: 0 auto; padding: 3.75rem 1.5rem 2rem;
   display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 2rem; align-items: center;
@@ -147,4 +158,15 @@ li { margin: .2rem 0; }
   .skip, .page > nav, .theme-toggle { display: none; }
   .masthead { background: none; border: 0; }
   a { color: inherit; }
+}
+
+/* Research figures (public-domain NCI/NIH micrographs) */
+.research-fig { float: right; width: 14rem; margin: .35rem 0 1rem 1.5rem; }
+.research-fig img { display: block; width: 100%; height: auto; border-radius: 2px; }
+.research-fig figcaption { margin-top: .35rem; font-size: .8rem; line-height: 1.4; color: var(--muted); }
+#research h3 { clear: both; }
+#research::after { content: ""; display: block; clear: both; }
+@media (max-width: 640px) {
+  .masthead { background-size: auto 70%; background-position: right bottom; }
+  .research-fig { float: none; width: 100%; max-width: 16rem; margin: .5rem 0 1rem; }
 }
