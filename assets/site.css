@@ -21,7 +21,6 @@
   --accent-hover: #074845;
   --date: #3f6e6a;
   --focus: #0b6763;
-  --band-image: url("img/band-contours-light.png");
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -36,7 +35,6 @@
     --accent-hover: #a5ddd7;
     --date: #93bdb7;
     --focus: #72c6bd;
-  --band-image: url("img/band-contours-dark.png");
     color-scheme: dark;
   }
 }
@@ -51,7 +49,6 @@
   --accent-hover: #a5ddd7;
   --date: #93bdb7;
   --focus: #72c6bd;
-  --band-image: url("img/band-contours-dark.png");
   color-scheme: dark;
 }
 
@@ -75,11 +72,12 @@ sup { line-height: 0; }
 
 .skip { position: absolute; left: 1rem; top: -4rem; background: var(--ink); color: var(--bg); padding: .4rem .8rem; z-index: 2; }
 .skip:focus { top: 1rem; }
+.skip:hover { color: var(--bg); }
 
 /* Header band */
 .masthead {
-  /* Faint UMAP of the public 10x PBMC 3k dataset; capped at 16% opacity so text contrast stays AA. */
-  background: var(--band) var(--band-image) no-repeat right center / cover;
+  /* Plain tinted band; only the bottom rule separates it from the page. */
+  background: var(--band);
   border-bottom: 1px solid var(--band-rule);
 }
 .masthead__inner {
@@ -163,6 +161,5 @@ li { margin: .2rem 0; }
 #research h3 { clear: both; }
 #research::after { content: ""; display: block; clear: both; }
 @media (max-width: 640px) {
-  .masthead { background-size: auto 70%; background-position: right bottom; }
   .research-fig { float: none; width: 100%; max-width: 16rem; margin: .5rem 0 1rem; }
 }
